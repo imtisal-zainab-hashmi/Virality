@@ -445,3 +445,21 @@ Team Dev.Dynamics &nbsp;/&nbsp; Build with fastn Hackathon, October 2026
     </td>
   </tr>
 </table>
+
+## Contributors
+
+<p align="center">
+  <img src="docs/images/contributors.svg" alt="Contributors: Aiman Ali and Syeda Imtisal Zainab Hashmi" width="100%" />
+  <br />
+  <a href="https://github.com/aemi6296-crypto">@aemi6296-crypto</a> &nbsp;|&nbsp; <a href="https://github.com/imtisal-zainab-hashmi">@imtisal-zainab-hashmi</a>
+</p>
+
+<div align="center">
+
+**VIRALITY** &nbsp;/&nbsp; Built with fastn, Lovable, and Google Gemini
+<br />
+Team Dev.Dynamics &nbsp;/&nbsp; Build with fastn Hackathon, October 2026
+
+<sub>Keep Fastn credentials out of source control. If a key is ever committed by mistake, rotate it immediately in Fastn Settings.</sub>
+
+</div>
