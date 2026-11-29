@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="VIRALITY: Know if your Reel will pop before you post">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07080a"/>
+      <stop offset="0.6" stop-color="#0d1110"/>
+      <stop offset="1" stop-color="#17220c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.15" r="0.75">
+      <stop offset="0" stop-color="#B6F23C" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#B6F23C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B6F23C" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#B6F23C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#glow)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <line x1="740" y1="215" x2="1150" y2="215"/>
+    <line x1="740" y1="255" x2="1150" y2="255"/>
+    <line x1="740" y1="295" x2="1150" y2="295"/>
+    <line x1="740" y1="335" x2="1150" y2="335"/>
+  </g>
+
+  <!-- retention curve vs benchmark -->
+  <path d="M740 222 C800 236 840 250 900 262 C960 274 1010 292 1060 304 C1100 314 1130 322 1150 326 L1150 335 L740 335 Z" fill="url(#area)"/>
+  <path d="M740 222 C800 236 840 250 900 262 C960 274 1010 292 1060 304 C1100 314 1130 322 1150 326" fill="none" stroke="#B6F23C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/>
+  <path d="M740 216 C800 224 850 232 900 240 C960 250 1020 262 1070 272 C1100 278 1130 284 1150 288" fill="none" stroke="#FF4D5E" stroke-width="2.5" stroke-dasharray="8 7"/>
+
+  <!-- score gauge -->
+  <circle cx="1030" cy="115" r="62" fill="none" stroke="#1d2218" stroke-width="12"/>
+  <circle cx="1030" cy="115" r="62" fill="none" stroke="#B6F23C" stroke-width="12" stroke-linecap="round"
+          stroke-dasharray="330 390" transform="rotate(130 1030 115)"/>
+  <text x="1030" y="128" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-size="46" font-weight="900" fill="#B6F23C">84</text>
+  <text x="1030" y="150" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="3" fill="#8b9282">VIRAL SCORE</text>
+
+  <!-- logo mark -->
+  <circle cx="92" cy="78" r="26" fill="#B6F23C"/>
+  <path d="M97 62 L83 82 H92 L88 96 L102 76 H93 Z" fill="#0b0c0e"/>
+  <text x="132" y="86" font-family="Consolas, Menlo, monospace" font-size="15" letter-spacing="5" fill="#9aa093">MULTIMODAL VIRALITY PREDICTION</text>
+
+  <!-- wordmark -->
+  <text x="62" y="236" font-family="Arial Black, Helvetica, Arial, sans-serif" font-size="108" font-weight="900" letter-spacing="3" fill="#F5F4EC">VIRALITY</text>
+
+  <!-- tagline -->
+  <text x="64" y="304" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#C9CBC0">Know if your Reel will <tspan fill="#B6F23C" font-weight="800">pop</tspan> before you post.</text>
+  <text x="64" y="342" font-family="Consolas, Menlo, monospace" font-size="14" letter-spacing="2" fill="#7c8374">TIKTOK  /  INSTAGRAM REELS  /  YOUTUBE SHORTS</text>
+
+  <rect x="1" y="1" width="1198" height="378" rx="23" fill="none" stroke="#2b3123" stroke-width="2"/>
+</svg>
