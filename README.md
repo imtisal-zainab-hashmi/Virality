@@ -415,39 +415,6 @@ Team Dev.Dynamics &nbsp;/&nbsp; Build with fastn Hackathon, October 2026
 
 ## Contributors
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/aemi6296-crypto">
-        <img src="https://github.com/aemi6296-crypto.png?size=200" width="110" alt="Aiman Ali" />
-      </a>
-      <br /><br />
-      <b>Aiman Ali</b>
-      <br />
-      <sub>Developer</sub>
-      <br /><br />
-      <a href="https://github.com/aemi6296-crypto">
-        <img src="https://img.shields.io/badge/GitHub-aemi6296--crypto-0B0C0E?style=flat-square&logo=github&logoColor=white&labelColor=2F7BFF" alt="aemi6296-crypto on GitHub" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/imtisal-zainab-hashmi">
-        <img src="https://github.com/imtisal-zainab-hashmi.png?size=200" width="110" alt="Syeda Imtisal Zainab Hashmi" />
-      </a>
-      <br /><br />
-      <b>Syeda Imtisal Zainab Hashmi</b>
-      <br />
-      <sub>Developer</sub>
-      <br /><br />
-      <a href="https://github.com/imtisal-zainab-hashmi">
-        <img src="https://img.shields.io/badge/GitHub-imtisal--zainab--hashmi-0B0C0E?style=flat-square&logo=github&logoColor=white&labelColor=2F7BFF" alt="imtisal-zainab-hashmi on GitHub" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-## Contributors
-
 <p align="center">
   <img src="docs/images/contributors.svg" alt="Contributors: Aiman Ali and Syeda Imtisal Zainab Hashmi" width="100%" />
   <br />
